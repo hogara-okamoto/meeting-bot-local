@@ -40,10 +40,12 @@ ollama serve
 
 # モデルのダウンロード
 ollama pull qwen2.5:14b
+```
 
 ### 3. プロジェクトのセットアップ
-```bash
+
 # 仮想環境の作成と有効化
+```bash
 python3 -m venv .venv
 source .venv/bin/activate
 
@@ -52,6 +54,7 @@ pip install openai
 
 # 起動方法
 python3 main.py
+```
 
 ### 開発ログ (History)
 
