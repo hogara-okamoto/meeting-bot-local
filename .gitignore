@@ -1,0 +1,25 @@
+# .gitignore
+
+# Python virtual environment
+.venv/
+venv/
+ENV/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables (API Keys etc)
+.env
+
+# IDE settings
+.vscode/
+.idea/
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Large model files (if downloaded locally)
+*.gguf
+*.bin
