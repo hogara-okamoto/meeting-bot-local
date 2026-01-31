@@ -44,7 +44,7 @@ ollama pull qwen2.5:14b
 
 ### 3. プロジェクトのセットアップ
 
-# 仮想環境の作成と有効化
+### 仮想環境の作成と有効化
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
